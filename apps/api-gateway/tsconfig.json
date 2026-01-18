@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "CommonJS",
+        "moduleResolution": "Node",
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "skipLibCheck": true,
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "baseUrl": ".",
+        "paths": {
+            "@fraud/shared": [
+                "../../packages/shared/src/index.ts"
+            ],
+            "@fraud/database": [
+                "../../packages/database/src/index.ts"
+            ]
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "fraud-intell-ai",
+  "version": "1.0.0",
+  "description": "AI Financial Fraud Intelligence Network",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=@fraud/api-gateway",
+    "dev:ingestion": "npm run dev --workspace=@fraud/ingestion-service",
+    "dev:graph": "npm run dev --workspace=@fraud/graph-service",
+    "dev:frontend": "npm run dev --workspace=@fraud/frontend"
+  },
+  "dependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
